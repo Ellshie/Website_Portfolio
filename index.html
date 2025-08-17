@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>devElls Portfolio</title>
+  
+  <!-- font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  
+  <!-- boxicons -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+ 
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- typed.js -->
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+  
+
+</head> 
+<body>
+  <!-- header design -->
+  <div class="headerImage">
+  <header class="header">
+    <a href="index.html"><img src="logo.png" class="logo"></a>
+    
+    <i class='bx bx-menu' id="menu-icon"></i>
+    <nav class="navbar">
+      <a href="#index">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home section -->
+  <section class="home" id="index">
+   
+    <div class="home-content">
+    <h3>Hello I'm <span> Erniella Manalansan</span></h3>
+    <h1><span class="multiple-text"></span></h1> 
+    <p>I design and manage professional websites, 
+      create compelling content, and apply SEO strategies 
+      that help brands stand out and grow online. From concept to launch, 
+      I deliver digital solutions that combine creativity, functionality,
+       and measurable results.</p>
+      <a href="#contact" class="btn1">Get In Touch</a>
+    </div>
+  </div>
+  </section>
+ <!-- about section-->
+  
+ <section class="about" id="about">
+  <div class="about-img">
+    <img src="about.gif" alt="">
+  </div>
+
+  <div class="about-content">
+    <h2 class="heading">About <span>Me</span></h2>
+    <p>I’m Erniella Manalansan, known as Ells. 
+      I’m a Web Developer & Digital Specialist with experience creating clean, 
+      functional, and visually appealing websites. I combine technical expertise 
+      with a strong understanding of digital strategies to help businesses build 
+      their online presence and connect with their audience effectively. </p>
+
+      <div class="tab-titles">
+        <p class="tab-links active-link" onClick="opentab('education')">Education</p>
+        <p class="tab-links" onClick="opentab('certificates')">Certificates</p>
+        <p class="tab-links" id="download-cv">Download CV</p>
+    </div>
+    
+      <div class="tab-contents active-tab" id="education">
+        <ul>
+          <li><span>High School Diploma</span>
+            <br>System Plus College Foundation</li>
+            <li><span>Bachelor of Science in Information Technology with Area of specialization in Web Development</span>
+              <br>Holy Angel University</li>
+        </ul>
+      </div>
+
+      <div class="tab-contents" id="certificates">
+        <ul>
+          <li><span>SEO Certified (2023)<a href="https://drive.google.com/file/d/1g1bVVVSMhAeJT4kbI8GtQwRm_J17TDq6/view?usp=sharing">
+              <i class='bx bx-link-external' style="color: white;"></i></span></a>
+            <br>HubSpot Academy</li>
+            <li><span>HubSpot SEO II Certified (2023)<a href="https://drive.google.com/file/d/1JfX-Zmrr1uSfbaUaD-1tb5DEqv3e8qLQ/view?usp=sharing">
+              <i class='bx bx-link-external' style="color: white;"></i></span></a></span>
+              <br>HubSpot Academy</li>
+            <li><span>Red Hat System Administration Certificate of Attendance (2022)<a href="https://drive.google.com/file/d/1aMRrJf4SR901ix0kLjZYv2zQzwled58x/view?usp=sharing">
+              <i class='bx bx-link-external' style="color: white;"></i></span></a></span>
+              <br>Red Hat Academy</li>
+        </ul>
+      </div>
+
+    
+  </div>
+</section>
+
+<!-- skills section -->
+<section class="skills" id="skills">
+  <div class="main-text">
+    <h2>My <span>Skills</span> & <span>Services</span></h2>
+  </div>
+
+    <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-icon">💻</span>
+                    <h3 class="service-title">Web Development</h3>
+                    <ul class="service-list">
+                        <li>Responsive website design and development</li>
+                        <li>WordPress customization & maintenance</li>
+                        <li>Front-end coding (HTML, CSS, JavaScript)</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">🎨</span>
+                    <h3 class="service-title">Content & Media</h3>
+                    <ul class="service-list">
+                        <li>Creating digital content for websites & social media</li>
+                        <li>Basic graphic design for branding and promotions</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">🎯</span>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <ul class="service-list">
+                        <li>Wireframing and layout design using Figma or Canva</li>
+                        <li>Enhancing user experience with intuitive interfaces</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">📈</span>
+                    <h3 class="service-title">Digital Marketing</h3>
+                    <ul class="service-list">
+                        <li>SEO optimization & keyword research</li>
+                        <li>Social media management & campaigns</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">🛠️</span>
+                    <h3 class="service-title">Technical & Admin Support</h3>
+                    <ul class="service-list">
+                        <li>Troubleshooting and website support</li>
+                        <li>Data organization & project assistance</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">🔍</span>
+                    <h3 class="service-title">Research</h3>
+                    <ul class="service-list">
+                        <li>Market research and competitor analysis</li>
+                        <li>Trend insights to guide digital strategies</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+</section>
+
+
+<!-- PORTFOLIO -->
+    <!-- PORTFOLIO -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Latest <span>Project</span></h2>
+        <div class="portfolio-container">
+
+            <div class="portfolio-box">
+                <img src="blog.png" alt="Blog Website Preview">
+                <div class="portfolio-layer">
+                    <h4>Blog Website</h4>
+                    <p>I designed and crafted this WordPress site from start to finish, showcasing my skills in both web design and WordPress development.</p>
+                    <a href="https://thekwekkwekdiary.wordpress.com/" target="_blank" aria-label="View Blog Website">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="RobotsHelper.png" alt="Robots Helper Website Preview">
+                <div class="portfolio-layer">
+                    <h4>Company Website</h4>
+                    <p>I created this company website using Google Sites, ensuring a clean layout and user-friendly navigation to showcase services effectively.</p>
+                    <a href="https://www.robotshelper.com/" target="_blank" aria-label= "View Robots Helper Website">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="getfundsnow.png" alt="Get Funds Now Directory Website Preview">
+                <div class="portfolio-layer">
+                    <h4>Directory Website</h4>
+                    <p>I developed and designed this WordPress directory site, "Get Funds Now", to help users compare business financing options through categorized pages, dynamic listings, and user-friendly navigation.</p>
+                    <a href="https://www.getfundsnow.us/" target="_blank" aria-label= "View Directory Website">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="portfolio-box">
+                <img src="school.png" alt="School Website Preview">
+                <div class="portfolio-layer">
+                    <h4>School Website</h4>
+                    <p>Explore my school website design, a solo creation capturing the essence of the institution from concept to execution.</p>
+                    <a href="https://ellshie.github.io/riverdale-school-website/" target="_blank" aria-label="View School Website">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="portfolio-box">
+                <img src="booking.png" alt="Web Integration Project Preview">
+                <div class="portfolio-layer">
+                    <h4>Web Integration</h4>
+                    <p>This is a group project and my role focused on seamless web integration with other applications.</p>
+                    <a href="https://grp5-asi.bitbucket.io/" target="_blank" aria-label="View Web Integration Project">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="portfolio-box hidden">
+                <img src="ecommerce.png" alt="Ecommerce Website Preview">
+                <div class="portfolio-layer">
+                    <h4>Ecommerce Website</h4>
+                    <p>I enhanced the ecommerce site's UI as a frontend developer in our team project.</p>
+                    <a href="https://ellshie.github.io/House-of-Petals/" target="_blank" aria-label="View Ecommerce Website">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="portfolio-box">
+                <img src="pomodoro-timer.png" alt="Pomodoro Timer Web App Preview">
+                <div class="portfolio-layer">
+                    <h4>Pomodoro Timer</h4>
+                    <p>I built this productivity-focused web app to help users manage their time using the Pomodoro technique. It features a timer, work and break intervals, and a simple, user-friendly design.</p>
+                    <a href="https://ellshie.github.io/pomodoro-timer/" target="_blank" aria-label="View Pomodoro Timer">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="portfolio-box hidden">
+                <img src="ping-pong.png" alt="Ping-Pong Game Preview">
+                <div class="portfolio-layer">
+                    <h4>Ping-Pong Game</h4>
+                    <p>Beat boredom: try my snappy ping-pong game. HTML, CSS, JavaScript fun!</p>
+                    <a href="https://ellshie.github.io/Ping-Pong-Game/" target="_blank" aria-label="View Ping-Pong Game">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="portfolio-box hidden">
+                <img src="tictactoe.png" alt="Tic-Tac-Toe Game Preview">
+                <div class="portfolio-layer">
+                    <h4>Tic-Tac-Toe Game</h4>
+                    <p>Experience fun with Tic Tac Toe game – a classic brought to life with simplicity and JavaScript magic.</p>
+                    <a href="https://ellshie.github.io/Tic-Tac-Toe/" target="_blank" aria-label="View Tic-Tac-Toe Game">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <button id="see-more-btn" class="portfolio-btn" type="button">See More</button>
+    </section>
+
+<!-- contact section -->
+<section class="contact" id="contact">
+  <div class="container">
+    <h2>Get In <span>Touch</span></h2>
+    <p>Contact me and let's bring your ideas to life!</p>
+    
+     <div class="contact-wrapper">
+                <div class="contact-form">
+                    <h3>Send Message</h3>
+                    <form id="contactForm" action="https://formsubmit.co/erniellamanalansan.work@gmail.com" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" name="name" id="name" placeholder="Enter your full name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" name="email" id="email" placeholder="Enter your email address" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea name="message" id="message" placeholder="Tell me about your project or inquiry..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn" id="submitBtn">
+                            <span id="btnText">Send Message</span>
+                        </button>
+                        
+                        <div id="statusMessage" class="status-message"></div>
+                    </form>
+                </div>
+                
+      <div class="contact-info">
+        <h3>Contact Information</h3>
+        <p><i class='bx bxs-phone' ></i>&nbsp;&nbsp;&nbsp;+63 949 684 7425</p>
+        <p><i class='bx bxl-gmail' ></i>&nbsp;&nbsp;&nbsp;erniellamanalansan.work@gmail.com</p>
+        <p><i class='bx bxs-map' ></i>&nbsp;&nbsp;&nbsp;Hermosa, Bataan</p>
+        <br><br><br><br>
+        <div class="soc">
+        <a href="https://www.facebook.com/jeanella.manalansan" target=”_blank”>
+          <i class='bx bxl-meta'></i>
+        </a>
+        <a href="https://www.instagram.com/ej_mnlnsn/" target=”_blank”>
+          <i class='bx bxl-instagram-alt' ></i>
+        </a>
+        <a href="https://www.linkedin.com/in/erniella-manalansan-455581282/" target=”_blank”>
+          <i class='bx bxl-linkedin-square' ></i>
+        </a>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- scroll reveal -->
+<script src="https://unpkg.com/scrollreveal"></script>
+<!--JS LINK--> 
+<script src="script.js">
+
+</script>
+
+  </body>
+  </html>
